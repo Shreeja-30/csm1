@@ -1,3 +1,3 @@
-x = 10
-y=24
+x = int(input("enter first integer"))
+y= int(input("Enter second integer"))
 print(x-y)
